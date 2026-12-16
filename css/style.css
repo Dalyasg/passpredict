@@ -1,0 +1,45 @@
+/* PassPredict · Dalia Alotibi */
+:root{--ink:#f7ecf9;--mute:#c9b5d3;--plum:#5b3270;--deep:#1e0f27;--deep2:#2e1739;--rose:#f3d0c1;--copper:#c98a74;--ok:#7fd8b0;--bad:#ff8a8a;--warn:#ffd27f;--card:rgba(255,255,255,.06);--line:rgba(243,208,193,.18);--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;color:var(--ink);background:radial-gradient(1200px 600px at 85% -10%,#4a2560 0%,transparent 60%),radial-gradient(900px 500px at -10% 110%,#3a1d48 0%,transparent 55%),var(--deep);line-height:1.6}
+a{color:var(--rose)}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}
+header.brand{display:flex;align-items:center;gap:14px;padding:14px 20px;border-bottom:1px solid var(--line);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20;background:rgba(30,15,39,.72)}
+header.brand svg{width:42px;height:42px;flex:none}
+header.brand .who{line-height:1.2}
+header.brand .who b{display:block;font-size:15px}
+header.brand .who small{color:var(--copper);letter-spacing:1.5px;font-size:11px;font-weight:600}
+header.brand .sp{flex:1}
+.pill{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 14px;cursor:pointer;font-size:13px;font-weight:600;transition:.2s}
+.pill:hover{border-color:var(--rose);background:rgba(243,208,193,.12)}
+.btn{border:0;border-radius:12px;padding:11px 18px;font-weight:700;cursor:pointer;background:linear-gradient(135deg,var(--rose),var(--copper));color:#2e1739;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(201,138,116,.35)}
+.btn.ghost{background:transparent;color:var(--rose);border:1px solid var(--line)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+h1.title{font-size:clamp(26px,4vw,40px);line-height:1.2;margin:26px 0 6px;background:linear-gradient(90deg,var(--rose),#fff,var(--copper));-webkit-background-clip:text;background-clip:text;color:transparent}
+p.lead{color:var(--mute);margin-bottom:22px;max-width:680px}
+input,select,textarea{background:rgba(0,0,0,.25);border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--copper);outline-offset:1px}
+label{font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
+.grid{display:grid;gap:14px}
+footer.brand{text-align:center;color:var(--mute);font-size:12px;padding:30px 0 40px}
+footer.brand a{text-decoration:none}
+.fade{animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+[hidden]{display:none!important}
+.lay{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start}
+@media(max-width:900px){.lay{grid-template-columns:1fr}}
+canvas{width:100%;display:block;border-radius:12px}
+.row3{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px;color:var(--mute);font-size:13px}
+.row3 input[type=range]{width:120px}
+.sl{margin:10px 0}.sl label{display:flex;justify-content:space-between}.sl b{color:var(--rose)}
+.prob{text-align:center;margin:14px 0}.prob b{font-size:46px;line-height:1;display:block}
+.w{display:grid;grid-template-columns:110px 1fr 50px;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.w .b{height:10px;border-radius:6px;background:rgba(255,255,255,.07);position:relative}
+.w .b i{position:absolute;top:0;bottom:0;border-radius:6px}
+.mt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.mt div{background:rgba(255,255,255,.04);border-radius:10px;padding:8px;text-align:center}.mt b{display:block;font-size:20px;color:var(--rose)}.mt small{color:var(--mute);font-size:11px}
+.leg{display:flex;gap:14px;font-size:12px;color:var(--mute);margin-top:6px}
+.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-inline-end:5px;vertical-align:middle}
